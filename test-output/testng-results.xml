@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-23T10:59:18 IST" name="Default suite" finished-at="2025-09-23T10:59:31 IST" duration-ms="13416">
+    <groups>
+    </groups>
+    <test started-at="2025-09-23T10:59:18 IST" name="Default test" finished-at="2025-09-23T10:59:31 IST" duration-ms="13416">
+      <class name="BaseClassUtilization.TestScript1">
+        <test-method is-config="true" signature="bs()[pri:0, instance:BaseClassUtilization.TestScript1@2101b44a]" started-at="2025-09-23T10:59:18 IST" name="bs" finished-at="2025-09-23T10:59:18 IST" duration-ms="8" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bs -->
+        <test-method is-config="true" signature="bt()[pri:0, instance:BaseClassUtilization.TestScript1@2101b44a]" started-at="2025-09-23T10:59:18 IST" name="bt" finished-at="2025-09-23T10:59:18 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bt -->
+        <test-method is-config="true" signature="bc()[pri:0, instance:BaseClassUtilization.TestScript1@2101b44a]" started-at="2025-09-23T10:59:18 IST" name="bc" finished-at="2025-09-23T10:59:22 IST" duration-ms="3880" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bc -->
+        <test-method is-config="true" signature="bm()[pri:0, instance:BaseClassUtilization.TestScript1@2101b44a]" started-at="2025-09-23T10:59:22 IST" name="bm" finished-at="2025-09-23T10:59:31 IST" duration-ms="9292" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bm -->
+        <test-method signature="Text()[pri:0, instance:BaseClassUtilization.TestScript1@2101b44a]" started-at="2025-09-23T10:59:31 IST" name="Text" finished-at="2025-09-23T10:59:31 IST" duration-ms="9" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Text -->
+        <test-method is-config="true" signature="am()[pri:0, instance:BaseClassUtilization.TestScript1@2101b44a]" started-at="2025-09-23T10:59:31 IST" name="am" finished-at="2025-09-23T10:59:31 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- am -->
+        <test-method is-config="true" signature="ac()[pri:0, instance:BaseClassUtilization.TestScript1@2101b44a]" started-at="2025-09-23T10:59:31 IST" name="ac" finished-at="2025-09-23T10:59:31 IST" duration-ms="202" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ac -->
+        <test-method is-config="true" signature="at()[pri:0, instance:BaseClassUtilization.TestScript1@2101b44a]" started-at="2025-09-23T10:59:31 IST" name="at" finished-at="2025-09-23T10:59:31 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- at -->
+        <test-method is-config="true" signature="as()[pri:0, instance:BaseClassUtilization.TestScript1@2101b44a]" started-at="2025-09-23T10:59:31 IST" name="as" finished-at="2025-09-23T10:59:31 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- as -->
+      </class> <!-- BaseClassUtilization.TestScript1 -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
